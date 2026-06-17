@@ -12,7 +12,7 @@ function App() {
       <div className="app-container">
         {/* SEO Optimization */}
         <Helmet>
-          <title>John Doe | Full Stack Developer Portfolio</title>
+          <title> Full Stack Developer Portfolio</title>
           <meta name="description" content="Welcome to my professional portfolio. Explore my software engineering projects, tech stack resume, and get in touch." />
           <meta name="keywords" content="Full Stack Developer, React, Node.js, MongoDB, Software Engineer, Portfolio" />
           <meta property="og:title" content="John Doe | Portfolio" />
@@ -22,7 +22,7 @@ function App() {
 
         {/* Navigation Bar */}
         <nav className="navbar">
-          <div className="logo">MM.DEV</div>
+          <div className="logo">sri.dev</div>
           <div className="nav-links">
             <a href="#about">About</a>
             <a href="#resume">Resume</a>
